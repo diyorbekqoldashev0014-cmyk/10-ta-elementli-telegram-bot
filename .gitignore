@@ -1,22 +1,19 @@
-# Python
 __pycache__/
 *.py[cod]
 *$py.class
 venv/
 .venv/
 
-# Maxfiy sozlamalar
 .env
 .env.*
 !.env.example
 
-# Bot bazasi (bot.py dagi data.json)
 data.json
 *.db
 *.db-journal
 *.sqlite3
+*.csv
 
-# Muhit va tizim chiqindilari
 .git/
 .idea/
 .vscode/
