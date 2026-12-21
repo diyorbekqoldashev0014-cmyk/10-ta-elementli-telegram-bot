@@ -1,0 +1,6 @@
+_pycache_
+*.pyc
+*.db
+*.db-journal
+*.cvs
+.git
