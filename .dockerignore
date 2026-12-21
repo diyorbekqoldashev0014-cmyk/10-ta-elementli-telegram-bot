@@ -1,6 +1,21 @@
-_pycache_
-*.pyc
+# Python kesh va bayt-kod
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Muhit va maxfiy ma'lumotlar (BOT_TOKEN, API kalitlar!)
+.env
+.env.*
+venv/
+.venv/
+
+# Ma'lumotlar bazasi (SQLite)
 *.db
 *.db-journal
-*.cvs
-.git
+*.sqlite3
+
+# Git va IDE/OS chiqindilari
+.git/
+.idea/
+.vscode/
+.DS_Store
